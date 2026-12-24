@@ -40,4 +40,4 @@ This project uses portfolio/practice data and demonstrates Excel-based analysis,
 ## Author
 
 **Raneem Alzahrani**  
-[LinkedIn](https://www.linkedin.com/in/raneem-alzhrani-/) · [Portfolio](https://sites.google.com/view/raneemalzahrany/home) · [GitHub](https://github.com/Raneem6)
+[LinkedIn](https://www.linkedin.com/in/raneem-alzhrani-/) · [Portfolio](https://raneem-career-portfolio.raneem7788.chatgpt.site/) · [GitHub](https://github.com/Raneem6)
